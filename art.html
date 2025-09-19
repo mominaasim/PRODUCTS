@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Art Supplies - Stationery</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <style>
+    body {
+  background-color: #f8f9fa;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+h2{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial;
+    font-weight: bold;
+    font-size: 50px ;
+}
+
+.card {
+  transition: transform 0.2s;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.modal-img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.download-btn {
+  display: inline;
+  margin: 0 auto 20px auto; /* center + bottom spacing */
+  text-align: center;
+}
+
+.product-img {
+  height: 180px;
+  object-fit: contain;
+}
+
+.btn-custom {
+  border-radius: 25px;
+  font-weight: 500;
+}
+
+.modal-body {
+  text-align: center;
+  padding: 20px;
+}
+
+.product-card {
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease-in-out;
+  text-align: center;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+}
+  </style>
+</head>
+<body>
+
+  <div class="container py-5">
+    <h2 class="mb-5 text-center">Art Supplies</h2>
+
+    <div class="row g-4">
+
+      <!-- Product 1 -->
+      <div class="col-sm-6 col-md-4">
+        <div class="card product-card p-3">
+          <img src="https://rung.com.pk/cdn/shop/products/200005424_1024x1024.jpg?v=1591962608" class="product-img" alt="Sketchbook">
+          <div class="card-body">
+            <h5 class="card-title">Sketchbook</h5>
+            <p class="card-text text-muted">12 vibrant, non-toxic colors.</p>
+            <button class="btn btn-success btn-custom me-2">Add to Cart</button>
+            <button class="btn btn-outline-primary btn-custom" data-bs-toggle="modal" data-bs-target="#modal1">More Info</button>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Product 2 -->
+      <div class="col-sm-6 col-md-4">
+        <div class="card product-card p-3" height="200px" width="auto">
+          <img src="https://stationeryart.pk/wp-content/uploads/2022/06/ezgif.com-gif-maker-1.jpg" class="product-img" alt="Acrylic-Color">
+          <div class="card-body">
+            <h5 class="card-title">Acrylic-Color</h5>
+            <p class="card-text text-muted">vibrant 12-color set of Sakura acrylic paints</p>
+            <button class="btn btn-success btn-custom me-2">Add to Cart</button>
+            <button class="btn btn-outline-primary btn-custom" data-bs-toggle="modal" data-bs-target="#modal2">More Info</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="col-sm-6 col-md-4">
+        <div class="card product-card p-3">
+          <img src="https://rung.com.pk/cdn/shop/products/700928_560x.jpg?v=1592051174" class="product-img" alt="Water-Pencil-Color">
+          <div class="card-body">
+            <h5 class="card-title">Water-Pencil-Colour</h5>
+            <p class="card-text text-muted">vibrant, water-soluble, professional-quality pigments.</p>
+            <button class="btn btn-success btn-custom me-2">Add to Cart</button>
+            <button class="btn btn-outline-primary btn-custom" data-bs-toggle="modal" data-bs-target="#modal3">More Info</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="col-sm-6 col-md-4">
+        <div class="card product-card p-3">
+          <img src="https://stationeryart.pk/wp-content/uploads/2025/08/img_6520.jpeg" class="product-img" alt="Acrylic-Varnish">
+          <div class="card-body">
+            <h5 class="card-title">Acrylic-Varnish</h5>
+            <p class="card-text text-muted">aspiring artists and art students, and labeled as water-reducible.</p>
+            <button class="btn btn-success btn-custom me-2">Add to Cart</button>
+            <button class="btn btn-outline-primary btn-custom" data-bs-toggle="modal" data-bs-target="#modal4">More Info</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 5 -->
+      <div class="col-sm-6 col-md-4">
+        <div class="card product-card p-3">
+          <img src="https://m.media-amazon.com/images/I/61Gw0xXH3BL._UF350,350_QL80_.jpg" class="product-img" alt="Pastel-Pencils">
+          <div class="card-body">
+            <h5 class="card-title">Pastel-Pencils</h5>
+            <p class="card-text text-muted">soft texture, rich pigmentation, and 4mm core ideal for detailed pastel work.</p>
+            <button class="btn btn-success btn-custom me-2">Add to Cart</button>
+            <button class="btn btn-outline-primary btn-custom" data-bs-toggle="modal" data-bs-target="#modal5">More Info</button>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Product 6 -->
+      <div class="col-sm-6 col-md-4">
+        <div class="card product-card p-3">
+          <img src="https://static.webx.pk/files/4688/Images/Thumbnails-Large/keep-smiling-a4-60t-40-pages-a4-60gsm-tracing-paper-pad-1-4688-2033805-280324110013170.jpg" class="product-img" alt="Tracing-Paper-Pad">
+          <div class="card-body">
+            <h5 class="card-title">Tracing-Paper-Pad</h5>
+            <p class="card-text text-muted">ideal for quick sketching and drawing with pens or pencils.</p>
+            <button class="btn btn-success btn-custom me-2">Add to Cart</button>
+            <button class="btn btn-outline-primary btn-custom" data-bs-toggle="modal" data-bs-target="#modal6">More Info</button>
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+  </div>
+
+
+     
+
+  <!-- Modal 2 -->
+  <div class="modal fade" id="modal2" tabindex="-1" aria-labelledby="modal2Label" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Acrylic Paint Set </h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <img src="pdf viewer 4.JPG" alt="Acrylic Paint PDF Preview" class="modal-img">
+          <a href="Sakura.pdf" class="btn btn-outline-danger download-btn" download>Download PDF</a>
+          <button class="btn btn-success">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 3 -->
+  <div class="modal fade" id="modal3" tabindex="-1" aria-labelledby="modal3Label" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Water-Pencil-Color</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <img src="pdf viewer 3.JPG" alt="Water-Pencil-Color" class="modal-img">
+          <a href="Derwent.pdf" class="btn btn-outline-danger download-btn" download>Download PDF</a>
+          <button class="btn btn-success">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Modal 4 -->
+  <div class="modal fade" id="modal4" tabindex="-1" aria-labelledby="modal3Label" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Acrylic-Varnish</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <img src="pdf viewer 2.JPG" alt="Acrylic-Varnish" class="modal-img">
+          <a href="Bluebird.pdf" class="btn btn-outline-danger download-btn" download>Download PDF</a>
+          <button class="btn btn-success">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 5 -->
+  <div class="modal fade" id="modal5" tabindex="-1" aria-labelledby="modal3Label" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Pastel-Pencils</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <img src="pdf viewer 3.JPG" alt="Pastel-Pencils" class="modal-img">
+          <a href="Derwent.pdf" class="btn btn-outline-danger download-btn" download>Download PDF</a>
+          <button class="btn btn-success">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 6 -->
+  <div class="modal fade" id="modal6" tabindex="-1" aria-labelledby="modal1Label" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Tracing-Paper-Pad</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <img src="pdf preview.JPG" alt="Tracing-Paper-Pad PDF Preview" class="modal-img">
+          
+          
+          <a href="Canson.pdf" class="btn btn-outline-danger download-btn" download>Download PDF</a>
+          <button class="btn btn-success">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap Bundle JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
